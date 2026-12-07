@@ -1,0 +1,136 @@
+
+<div class="site">
+  <h1>🎵 MUSIC WORLD</h1>
+  <p>دنیای موسیقی، ساخته دست شما</p>
+  <input placeholder="جستجوی آهنگ...">
+  <h2>آهنگ‌های جدید</h2>
+  <div class="song">
+    🎧 آهنگ شماره یک
+    <button>پخش</button>
+  </div>
+  <div class="song">
+    🎧 آهنگ شماره دو
+    <button>پخش</button>
+  </div>
+  <h2>آهنگ خودت را منتشر کن!</h2>
+  <input type="file" accept="audio/*">
+</div>
+<style>
+body {
+  background: #111;
+  color: white;
+  font-family: sans-serif;
+  text-align: center;
+}
+.site { padding: 25px; }
+h1 { color: #b58aff; }
+input, .song {
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+}
+.song { background: #29213a; }
+button {
+  background: #9b59ff;
+  color: white;
+  border: 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+.brand {
+  background: #080808;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  border-bottom: 3px solid #9b59ff;
+}
+
+.brand h1 {
+  color: #b57aff;
+  font-size: 28px;
+  margin: 0;
+}
+
+.brand-icon {
+  background: #9b59ff;
+  color: white;
+  font-size: 35px;
+  padding: 10px;
+  border-radius: 15px;
+}
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+</style>
+#searchInput {
+  width: 90%;
+  padding: 14px;
+  margin: 20px 0;
+  background: #242424;
+  color: white;
+  border: 2px solid #9b59ff;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+.song {
+  background: #242424;
+  color: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border-right: 4px solid #9b59ff;
+}
+.music-player {
+  background: linear-gradient(135deg, #171020, #302044);
+  border: 2px solid #9b59ff;
+  border-radius: 20px;
+  padding: 18px;
+  margin: 20px 0;
+  box-shadow: 0 0 15px #9b59ff55;
+}
+
+.music-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.music-icon {
+  background: #9b59ff;
+  color: white;
+  font-size: 35px;
+  padding: 10px 15px;
+  border-radius: 15px;
+}
+
+.music-info h3 {
+  color: #d1aaff;
+  margin: 0;
+}
+
+.music-info p,
+.music-footer {
+  color: #c9b2e8;
+  font-size: 13px;
+}
+
+.music-player iframe {
+  border: none;
+  border-radius: 12px;
+}
+.music-cover {
+  width: 65px;
+  height: 65px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 2px solid #b57aff;
+  box-shadow: 0 0 12px #9b59ff;
+}
